@@ -31,6 +31,8 @@ python app.py
 
 ## Lessons Learned
 this is hard :(
+How incredibly annoying randomly generated things can be (clipping and inconvenient locations for example)
+the importance of player input and how important it is to give the player information
 
 ## Opportunities
 at the moment, bots just randomly try different things until they get the best score. Were I to have more brainpower I would have liked to have had a smarter AI. other than that maybe adding animations for the sake of dramatic effect.
